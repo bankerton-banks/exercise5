@@ -1,0 +1,77 @@
+button{
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+}
+
+.b1{
+    background-color: aqua;
+    border-color: blue;
+}
+
+.b2{
+    border-color: blueviolet;
+    background-color: crimson;
+}
+
+.b3{
+    border-color: rgb(53, 123, 15);
+    background-color: rgb(200, 220, 20);
+}
+
+.b4{
+    border-color: rgb(255, 0, 102);
+    background-color: rgb(220, 130, 20);
+}
+
+body{
+    background-color: cornflowerblue;
+}
+
+@media only screen and (max-width: 1000px) {
+    .b4{
+        display: none;
+    }
+}
+
+@media screen and (max-width: 781px) {
+    .b4{
+        display: none;
+    }
+
+    .b3{
+        display: none;
+    }
+}
+
+@media screen and (max-width: 601px) {
+    .b4{
+        display: none;
+    }
+
+    .b3{
+        display: none;
+    }
+
+    .b2{
+        display: none;
+    }
+}
+
+@media screen and (max-width: 501px) {
+    .b4{
+        display: none;
+    }
+
+    .b3{
+        display: none;
+    }
+
+    .b2{
+        display: none;
+    }
+
+    .b1{
+        display: none;
+    }
+}
